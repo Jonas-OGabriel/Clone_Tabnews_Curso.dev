@@ -1,0 +1,25 @@
+{
+  "name": "clone_tabnews",
+  "version": "1.0.0",
+  "description": "Um clone do tab news a ser desenvolvido no decorrer do curso.dev",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "next dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jonas-OGabriel/Clone_Tabnews_Curso.dev.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Jonas-OGabriel/Clone_Tabnews_Curso.dev/issues"
+  },
+  "homepage": "https://github.com/Jonas-OGabriel/Clone_Tabnews_Curso.dev#readme",
+  "dependencies": {
+    "next": "^13.1.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
